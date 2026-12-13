@@ -15,6 +15,7 @@
     "name": "Bangkok",
     "country": "Tajlandia",
     "from": "POZ",
+    "fromName": "Poznań",
     "path": "/bilety-czarterowe/tajlandia/bangkok"
    },
    {
@@ -22,22 +23,68 @@
     "name": "Phu Quoc",
     "country": "Wietnam",
     "from": "POZ",
+    "fromName": "Poznań",
+    "path": "/bilety-czarterowe/wietnam/phu-quoc"
+   },
+   {
+    "id": "ktw-bkk",
+    "name": "Bangkok",
+    "country": "Tajlandia",
+    "from": "KTW",
+    "fromName": "Katowice",
+    "path": "/bilety-czarterowe/tajlandia/bangkok"
+   },
+   {
+    "id": "ktw-hkt",
+    "name": "Phuket",
+    "country": "Tajlandia",
+    "from": "KTW",
+    "fromName": "Katowice",
+    "path": "/bilety-czarterowe/tajlandia/phuket"
+   },
+   {
+    "id": "ktw-pqc",
+    "name": "Phu Quoc",
+    "country": "Wietnam",
+    "from": "KTW",
+    "fromName": "Katowice",
     "path": "/bilety-czarterowe/wietnam/phu-quoc"
    }
   ]
  },
- "lastRun": "2026-12-13T11:50:05.870Z",
+ "lastRun": "2026-12-13T12:06:17.137Z",
  "destinations": {
   "bkk": {
    "cheapestKey": "bkk:2027-01-08:2027-01-23",
-   "lastSuccess": "2026-12-13T11:50:05.870Z",
+   "lastSuccess": "2026-12-13T12:06:17.137Z",
    "lastError": null,
    "tripsFound": 8,
    "departuresChecked": 9
   },
   "pqc": {
    "cheapestKey": "pqc:2027-02-28:2027-03-15",
-   "lastSuccess": "2026-12-13T11:50:05.870Z",
+   "lastSuccess": "2026-12-13T12:06:17.137Z",
+   "lastError": null,
+   "tripsFound": 9,
+   "departuresChecked": 9
+  },
+  "ktw-bkk": {
+   "cheapestKey": "ktw-bkk:2027-01-23:2027-02-07",
+   "lastSuccess": "2026-12-13T12:06:17.137Z",
+   "lastError": null,
+   "tripsFound": 9,
+   "departuresChecked": 9
+  },
+  "ktw-hkt": {
+   "cheapestKey": "ktw-hkt:2027-02-19:2027-03-06",
+   "lastSuccess": "2026-12-13T12:06:17.137Z",
+   "lastError": null,
+   "tripsFound": 8,
+   "departuresChecked": 9
+  },
+  "ktw-pqc": {
+   "cheapestKey": "ktw-pqc:2027-02-21:2027-03-08",
+   "lastSuccess": "2026-12-13T12:06:17.137Z",
    "lastError": null,
    "tripsFound": 9,
    "departuresChecked": 9
@@ -50,7 +97,7 @@
    "ret": "2027-01-23",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 3699,
@@ -92,7 +139,7 @@
    "ret": "2027-01-30",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 6199,
@@ -134,7 +181,7 @@
    "ret": "2027-02-06",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 3999,
@@ -176,7 +223,7 @@
    "ret": "2027-02-13",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -218,7 +265,7 @@
    "ret": "2027-02-20",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 4749,
@@ -260,7 +307,7 @@
    "ret": "2027-02-27",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 6699,
@@ -302,7 +349,7 @@
    "ret": "2027-03-06",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 5099,
@@ -344,7 +391,7 @@
    "ret": "2027-03-13",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 4349,
@@ -386,7 +433,7 @@
    "ret": "2027-01-18",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 4549,
@@ -428,7 +475,7 @@
    "ret": "2027-01-25",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 5449,
@@ -470,7 +517,7 @@
    "ret": "2027-02-01",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 5550,
@@ -512,7 +559,7 @@
    "ret": "2027-02-08",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 5299,
@@ -554,7 +601,7 @@
    "ret": "2027-02-15",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 4999,
@@ -596,7 +643,7 @@
    "ret": "2027-02-22",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -638,7 +685,7 @@
    "ret": "2027-03-01",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 7500,
@@ -680,7 +727,7 @@
    "ret": "2027-03-08",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 4499,
@@ -722,7 +769,7 @@
    "ret": "2027-03-15",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
    "available": true,
    "current": {
     "pp": 4049,
@@ -755,6 +802,1098 @@
      "t": "2026-12-13T11:50:05.870Z",
      "pp": 4049,
      "total": 20245
+    }
+   ]
+  },
+  "ktw-bkk:2027-01-02:2027-01-17": {
+   "destination": "ktw-bkk",
+   "out": "2027-01-02",
+   "ret": "2027-01-17",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 4549,
+    "total": 22745
+   },
+   "min": {
+    "pp": 4549,
+    "total": 22745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-01-02&idWylot=287948_433499&idPrzylot=287948_433522",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1640,
+   "returnPrice": 2909,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 4549,
+     "total": 22745
+    }
+   ]
+  },
+  "ktw-bkk:2027-01-09:2027-01-24": {
+   "destination": "ktw-bkk",
+   "out": "2027-01-09",
+   "ret": "2027-01-24",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 4699,
+    "total": 23495
+   },
+   "min": {
+    "pp": 4699,
+    "total": 23495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-01-09&idWylot=287950_433500&idPrzylot=287950_433523",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1520,
+   "returnPrice": 3179,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 4699,
+     "total": 23495
+    }
+   ]
+  },
+  "ktw-bkk:2027-01-16:2027-01-31": {
+   "destination": "ktw-bkk",
+   "out": "2027-01-16",
+   "ret": "2027-01-31",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5499,
+    "total": 27495
+   },
+   "min": {
+    "pp": 5499,
+    "total": 27495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-01-16&idWylot=287952_433501&idPrzylot=287952_433524",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1960,
+   "returnPrice": 3539,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5499,
+     "total": 27495
+    }
+   ]
+  },
+  "ktw-bkk:2027-01-23:2027-02-07": {
+   "destination": "ktw-bkk",
+   "out": "2027-01-23",
+   "ret": "2027-02-07",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 4299,
+    "total": 21495
+   },
+   "min": {
+    "pp": 4299,
+    "total": 21495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-01-23&idWylot=287954_433502&idPrzylot=287954_433525",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1720,
+   "returnPrice": 2579,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 4299,
+     "total": 21495
+    }
+   ]
+  },
+  "ktw-bkk:2027-01-30:2027-02-14": {
+   "destination": "ktw-bkk",
+   "out": "2027-01-30",
+   "ret": "2027-02-14",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 4449,
+    "total": 22245
+   },
+   "min": {
+    "pp": 4449,
+    "total": 22245,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-01-30&idWylot=287956_433503&idPrzylot=287956_433526",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1600,
+   "returnPrice": 2849,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 4449,
+     "total": 22245
+    }
+   ]
+  },
+  "ktw-bkk:2027-02-06:2027-02-21": {
+   "destination": "ktw-bkk",
+   "out": "2027-02-06",
+   "ret": "2027-02-21",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6899,
+    "total": 34495
+   },
+   "min": {
+    "pp": 6899,
+    "total": 34495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-02-06&idWylot=287958_433504&idPrzylot=287958_433527",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2760,
+   "returnPrice": 4139,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6899,
+     "total": 34495
+    }
+   ]
+  },
+  "ktw-bkk:2027-02-13:2027-02-28": {
+   "destination": "ktw-bkk",
+   "out": "2027-02-13",
+   "ret": "2027-02-28",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6799,
+    "total": 33995
+   },
+   "min": {
+    "pp": 6799,
+    "total": 33995,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-02-13&idWylot=287960_433505&idPrzylot=287960_433528",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2720,
+   "returnPrice": 4079,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6799,
+     "total": 33995
+    }
+   ]
+  },
+  "ktw-bkk:2027-02-20:2027-03-07": {
+   "destination": "ktw-bkk",
+   "out": "2027-02-20",
+   "ret": "2027-03-07",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6249,
+    "total": 31245
+   },
+   "min": {
+    "pp": 6249,
+    "total": 31245,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-02-20&idWylot=287962_433506&idPrzylot=287962_433529",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 3849,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6249,
+     "total": 31245
+    }
+   ]
+  },
+  "ktw-bkk:2027-02-27:2027-03-14": {
+   "destination": "ktw-bkk",
+   "out": "2027-02-27",
+   "ret": "2027-03-14",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5749,
+    "total": 28745
+   },
+   "min": {
+    "pp": 5749,
+    "total": 28745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-02-27&idWylot=287964_433507&idPrzylot=287964_433530",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6515",
+    "departureTime": "18:00",
+    "arrivalTime": "10:05",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6516",
+    "departureTime": "12:00",
+    "arrivalTime": "17:50",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2280,
+   "returnPrice": 3469,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5749,
+     "total": 28745
+    }
+   ]
+  },
+  "ktw-hkt:2027-01-01:2027-01-16": {
+   "destination": "ktw-hkt",
+   "out": "2027-01-01",
+   "ret": "2027-01-16",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 7599,
+    "total": 37995
+   },
+   "min": {
+    "pp": 7599,
+    "total": 37995,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-01-01&idWylot=285734_432881&idPrzylot=285734_432862",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "14:50",
+    "arrivalTime": "07:20",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 3040,
+   "returnPrice": 4559,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 7599,
+     "total": 37995
+    }
+   ]
+  },
+  "ktw-hkt:2027-01-08:2027-01-23": {
+   "destination": "ktw-hkt",
+   "out": "2027-01-08",
+   "ret": "2027-01-23",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6199,
+    "total": 30995
+   },
+   "min": {
+    "pp": 6199,
+    "total": 30995,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-01-08&idWylot=285736_432882&idPrzylot=285736_432863",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2440,
+   "returnPrice": 3759,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6199,
+     "total": 30995
+    }
+   ]
+  },
+  "ktw-hkt:2027-01-15:2027-01-30": {
+   "destination": "ktw-hkt",
+   "out": "2027-01-15",
+   "ret": "2027-01-30",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 7550,
+    "total": 37750
+   },
+   "min": {
+    "pp": 7550,
+    "total": 37750,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-01-15&idWylot=285738_432883&idPrzylot=285738_432864",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 5150,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 7550,
+     "total": 37750
+    }
+   ]
+  },
+  "ktw-hkt:2027-01-22:2027-02-06": {
+   "destination": "ktw-hkt",
+   "out": "2027-01-22",
+   "ret": "2027-02-06",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6149,
+    "total": 30745
+   },
+   "min": {
+    "pp": 6149,
+    "total": 30745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-01-22&idWylot=285740_432884&idPrzylot=285740_432865",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2420,
+   "returnPrice": 3729,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6149,
+     "total": 30745
+    }
+   ]
+  },
+  "ktw-hkt:2027-02-05:2027-02-20": {
+   "destination": "ktw-hkt",
+   "out": "2027-02-05",
+   "ret": "2027-02-20",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6049,
+    "total": 30245
+   },
+   "min": {
+    "pp": 6049,
+    "total": 30245,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-02-05&idWylot=285744_432886&idPrzylot=285744_432867",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2420,
+   "returnPrice": 3629,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6049,
+     "total": 30245
+    }
+   ]
+  },
+  "ktw-hkt:2027-02-12:2027-02-27": {
+   "destination": "ktw-hkt",
+   "out": "2027-02-12",
+   "ret": "2027-02-27",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6899,
+    "total": 34495
+   },
+   "min": {
+    "pp": 6899,
+    "total": 34495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-02-12&idWylot=285746_432887&idPrzylot=285746_432868",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2760,
+   "returnPrice": 4139,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6899,
+     "total": 34495
+    }
+   ]
+  },
+  "ktw-hkt:2027-02-19:2027-03-06": {
+   "destination": "ktw-hkt",
+   "out": "2027-02-19",
+   "ret": "2027-03-06",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5749,
+    "total": 28745
+   },
+   "min": {
+    "pp": 5749,
+    "total": 28745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-02-19&idWylot=285748_432888&idPrzylot=285748_432869",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2200,
+   "returnPrice": 3549,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5749,
+     "total": 28745
+    }
+   ]
+  },
+  "ktw-hkt:2027-02-26:2027-03-13": {
+   "destination": "ktw-hkt",
+   "out": "2027-02-26",
+   "ret": "2027-03-13",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5749,
+    "total": 28745
+   },
+   "min": {
+    "pp": 5749,
+    "total": 28745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/phuket?skad=KTW&oneWay=false&data=2027-02-26&idWylot=285750_432889&idPrzylot=285750_432870",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6545",
+    "departureTime": "15:10",
+    "arrivalTime": "07:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6546",
+    "departureTime": "09:40",
+    "arrivalTime": "15:35",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2220,
+   "returnPrice": 3529,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5749,
+     "total": 28745
+    }
+   ]
+  },
+  "ktw-pqc:2027-01-04:2027-01-18": {
+   "destination": "ktw-pqc",
+   "out": "2027-01-04",
+   "ret": "2027-01-18",
+   "days": 14,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6949,
+    "total": 34745
+   },
+   "min": {
+    "pp": 6949,
+    "total": 34745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-04&idWylot=287854_434923&idPrzylot=287854_433385",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "18:50",
+    "arrivalTime": "11:40",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1960,
+   "returnPrice": 4989,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6949,
+     "total": 34745
+    }
+   ]
+  },
+  "ktw-pqc:2027-01-10:2027-01-25": {
+   "destination": "ktw-pqc",
+   "out": "2027-01-10",
+   "ret": "2027-01-25",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6449,
+    "total": 32245
+   },
+   "min": {
+    "pp": 6449,
+    "total": 32245,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-10&idWylot=287435_433405&idPrzylot=287435_433386",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 4049,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6449,
+     "total": 32245
+    }
+   ]
+  },
+  "ktw-pqc:2027-01-17:2027-02-01": {
+   "destination": "ktw-pqc",
+   "out": "2027-01-17",
+   "ret": "2027-02-01",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6199,
+    "total": 30995
+   },
+   "min": {
+    "pp": 6199,
+    "total": 30995,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-17&idWylot=287439_433406&idPrzylot=287439_433387",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 3799,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6199,
+     "total": 30995
+    }
+   ]
+  },
+  "ktw-pqc:2027-01-24:2027-02-08": {
+   "destination": "ktw-pqc",
+   "out": "2027-01-24",
+   "ret": "2027-02-08",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6099,
+    "total": 30495
+   },
+   "min": {
+    "pp": 6099,
+    "total": 30495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-24&idWylot=287443_433407&idPrzylot=287443_433388",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2420,
+   "returnPrice": 3679,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6099,
+     "total": 30495
+    }
+   ]
+  },
+  "ktw-pqc:2027-01-31:2027-02-15": {
+   "destination": "ktw-pqc",
+   "out": "2027-01-31",
+   "ret": "2027-02-15",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 6149,
+    "total": 30745
+   },
+   "min": {
+    "pp": 6149,
+    "total": 30745,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-31&idWylot=287447_433408&idPrzylot=287447_433389",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2420,
+   "returnPrice": 3729,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 6149,
+     "total": 30745
+    }
+   ]
+  },
+  "ktw-pqc:2027-02-07:2027-02-22": {
+   "destination": "ktw-pqc",
+   "out": "2027-02-07",
+   "ret": "2027-02-22",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5999,
+    "total": 29995
+   },
+   "min": {
+    "pp": 5999,
+    "total": 29995,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-02-07&idWylot=287451_433409&idPrzylot=287451_433390",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 3599,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5999,
+     "total": 29995
+    }
+   ]
+  },
+  "ktw-pqc:2027-02-14:2027-03-01": {
+   "destination": "ktw-pqc",
+   "out": "2027-02-14",
+   "ret": "2027-03-01",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 7999,
+    "total": 39995
+   },
+   "min": {
+    "pp": 7999,
+    "total": 39995,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-02-14&idWylot=287455_433410&idPrzylot=287455_433391",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2800,
+   "returnPrice": 5199,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 7999,
+     "total": 39995
+    }
+   ]
+  },
+  "ktw-pqc:2027-02-21:2027-03-08": {
+   "destination": "ktw-pqc",
+   "out": "2027-02-21",
+   "ret": "2027-03-08",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5499,
+    "total": 27495
+   },
+   "min": {
+    "pp": 5499,
+    "total": 27495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-02-21&idWylot=287459_433411&idPrzylot=287459_433392",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2200,
+   "returnPrice": 3299,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5499,
+     "total": 27495
+    }
+   ]
+  },
+  "ktw-pqc:2027-02-28:2027-03-15": {
+   "destination": "ktw-pqc",
+   "out": "2027-02-28",
+   "ret": "2027-03-15",
+   "days": 15,
+   "firstSeen": "2026-12-13T12:06:17.137Z",
+   "lastSeen": "2026-12-13T12:06:17.137Z",
+   "available": true,
+   "current": {
+    "pp": 5499,
+    "total": 27495
+   },
+   "min": {
+    "pp": 5499,
+    "total": 27495,
+    "at": "2026-12-13T12:06:17.137Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-02-28&idWylot=287463_433412&idPrzylot=287463_433393",
+   "outbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6523",
+    "departureTime": "21:35",
+    "arrivalTime": "14:25",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "LOT Charters Dreamliner",
+    "flightNumber": "LO6524",
+    "departureTime": "16:25",
+    "arrivalTime": "22:40",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2200,
+   "returnPrice": 3299,
+   "history": [
+    {
+     "t": "2026-12-13T12:06:17.137Z",
+     "pp": 5499,
+     "total": 27495
     }
    ]
   }
