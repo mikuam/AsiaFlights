@@ -3,7 +3,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectTrips } from './collect.js';
 import { applyResults, emptyData, shouldAlert } from './history.js';
-import { buildEmail, describeEvent, sendEmail, smtpSettings } from './notify.js';
+import { buildEmail, describeEvent, routeLabel, sendEmail, smtpSettings } from './notify.js';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dataFile = resolve(root, 'docs', 'data', 'data.json');
@@ -49,7 +49,7 @@ async function main() {
     tripDays: config.tripDays,
     staleAfterHours: config.staleAfterHours,
     travellers: birthDates.length,
-    destinations: config.destinations.map(({ id, name, country, from, path }) => ({ id, name, country, from, path })),
+    destinations: config.destinations.map(({ id, name, country, from, fromName, path }) => ({ id, name, country, from, fromName, path })),
   };
 
   for (const destination of config.destinations) {
@@ -72,11 +72,11 @@ async function main() {
         tripsFound: result.trips.length,
         departuresChecked: result.departuresChecked,
       });
-      console.log(`${destination.name}: ${result.trips.length} trips from ${result.departuresChecked} departures.`);
+      console.log(`${routeLabel(destination)}: ${result.trips.length} trips from ${result.departuresChecked} departures.`);
     } catch (error) {
       Object.assign(state, { lastError: error.message, lastErrorAt: now });
-      failures.push(`${destination.name}: ${error.message}`);
-      console.error(`${destination.name}: check failed - ${error.stack ?? error.message}`);
+      failures.push(`${routeLabel(destination)}: ${error.message}`);
+      console.error(`${routeLabel(destination)}: check failed - ${error.stack ?? error.message}`);
     }
   }
 
@@ -84,7 +84,7 @@ async function main() {
   await mkdir(dirname(dataFile), { recursive: true });
   await writeFile(dataFile, `${JSON.stringify(data, null, 1)}\n`);
 
-  const nameOf = (id) => config.destinations.find((d) => d.id === id)?.name ?? id;
+  const nameOf = (id) => routeLabel(config.destinations.find((d) => d.id === id) ?? { name: id });
   for (const event of events) console.log(`Event: ${describeEvent(event, data, nameOf(event.destination))}`);
 
   if (shouldAlert(events) || sendTestEmail) {

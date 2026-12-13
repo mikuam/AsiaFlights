@@ -22,23 +22,25 @@ async function load() {
   return response.json();
 }
 
+const routeLabel = (d) => (d.fromName ? `${d.fromName} → ${d.name}` : `Poznań → ${d.name}`);
+
 function renderHeader(data) {
   const { meta } = data;
-  const names = meta.destinations.map((d) => d.name).join(' · ');
   document.getElementById('summary').textContent =
-    `Poznań → ${names} · departures ${shortDay(meta.departureFrom)} – ${shortDay(meta.departureTo)} · ` +
+    `${meta.destinations.length} routes · departures ${shortDay(meta.departureFrom)} – ${shortDay(meta.departureTo)} · ` +
     `${meta.tripDays.min}–${meta.tripDays.max} day trips · totals for ${meta.travellers} travellers`;
 
   const problems = [];
   const staleMs = (meta.staleAfterHours ?? 3) * 3_600_000;
   for (const d of meta.destinations) {
     const state = data.destinations[d.id] ?? {};
-    if (!state.lastSuccess) problems.push(`${d.name} has not been checked successfully yet.`);
+    const label = routeLabel(d);
+    if (!state.lastSuccess) problems.push(`${label} has not been checked successfully yet.`);
     else if (Date.now() - Date.parse(state.lastSuccess) > staleMs) {
-      problems.push(`${d.name} prices are out of date: last successful check ${ago(state.lastSuccess)}.`);
+      problems.push(`${label} prices are out of date: last successful check ${ago(state.lastSuccess)}.`);
     }
     if (state.lastError && (!state.lastSuccess || state.lastErrorAt > state.lastSuccess)) {
-      problems.push(`${d.name} last check failed: ${state.lastError}`);
+      problems.push(`${label} last check failed: ${state.lastError}`);
     }
   }
 
@@ -46,6 +48,44 @@ function renderHeader(data) {
   status.innerHTML =
     `Last checked <strong title="${escapeHtml(dateTime(data.lastRun))}">${ago(data.lastRun)}</strong>` +
     (problems.length ? `<div class="warning">${problems.map(escapeHtml).join('<br>')}</div>` : '');
+}
+
+function routeTrips(data, destinationId) {
+  return Object.values(data.trips)
+    .filter((t) => t.destination === destinationId && t.out >= data.meta.departureFrom && t.out <= data.meta.departureTo)
+    .sort((a, b) => (a.available === false) - (b.available === false) || a.current.pp - b.current.pp || a.out.localeCompare(b.out));
+}
+
+function renderOverview(container, data) {
+  const rows = data.meta.destinations
+    .map((d) => ({ d, cheapest: routeTrips(data, d.id).find((t) => t.available !== false) }))
+    .sort((a, b) => (a.cheapest?.current.pp ?? Infinity) - (b.cheapest?.current.pp ?? Infinity));
+
+  const section = document.createElement('section');
+  section.className = 'destination';
+  section.innerHTML = `
+    <h2>Cheapest per route</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Route</th><th>Dates</th><th class="num">Days</th><th class="num">Per person</th><th class="num">Total</th></tr></thead>
+        <tbody>
+          ${rows
+            .map(
+              ({ d, cheapest }, i) => `<tr class="${i === 0 && cheapest ? 'cheapest' : ''}">
+                <td><a href="#route-${escapeHtml(d.id)}">${escapeHtml(routeLabel(d))}</a></td>
+                ${
+                  cheapest
+                    ? `<td>${day(cheapest.out)} → ${day(cheapest.ret)}</td><td class="num">${cheapest.days}</td>
+                       <td class="num">${zl(cheapest.current.pp)}</td><td class="num">${zl(cheapest.current.total)}</td>`
+                    : '<td colspan="4" class="muted">No trips available</td>'
+                }
+              </tr>`,
+            )
+            .join('')}
+        </tbody>
+      </table>
+    </div>`;
+  container.appendChild(section);
 }
 
 function trend(record) {
@@ -58,16 +98,15 @@ function trend(record) {
 }
 
 function renderDestination(container, data, destination) {
-  const trips = Object.values(data.trips)
-    .filter((t) => t.destination === destination.id && t.out >= data.meta.departureFrom && t.out <= data.meta.departureTo)
-    .sort((a, b) => (a.available === false) - (b.available === false) || a.current.pp - b.current.pp || a.out.localeCompare(b.out));
+  const trips = routeTrips(data, destination.id);
   const available = trips.filter((t) => t.available !== false);
   const cheapest = available[0];
 
   const section = document.createElement('section');
   section.className = 'destination';
+  section.id = `route-${destination.id}`;
   section.innerHTML = `
-    <h2>Poznań → ${escapeHtml(destination.name)}</h2>
+    <h2>${escapeHtml(routeLabel(destination))}</h2>
     ${
       cheapest
         ? `<div class="best">
@@ -173,6 +212,7 @@ async function main() {
     }
     renderHeader(data);
     const container = document.getElementById('destinations');
+    renderOverview(container, data);
     for (const destination of data.meta.destinations) renderDestination(container, data, destination);
   } catch (error) {
     document.getElementById('status').innerHTML = `<div class="warning">${escapeHtml(error.message)}</div>`;

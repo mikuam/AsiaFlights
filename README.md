@@ -1,10 +1,11 @@
 # Charter flight price monitor
 
-Checks Rainbow ([r.pl](https://r.pl/bilety-czarterowe)) charter flight prices from Poznań every hour,
+Checks Rainbow ([r.pl](https://r.pl/bilety-czarterowe)) charter flight prices every hour,
 keeps a price history, emails you when prices drop and publishes a dashboard on GitHub Pages.
 
-Monitored now: **Poznań → Bangkok** and **Poznań → Phu Quoc**, departures 1 Jan – 28 Feb 2027,
-trips of 12–17 days (the charters only offer 8 or 15 days, so this means the 15-day trips).
+Monitored now: **Poznań → Bangkok**, **Poznań → Phu Quoc**, **Katowice → Bangkok**, **Katowice → Phuket**
+and **Katowice → Phu Quoc**, departures 1 Jan – 28 Feb 2027, trips of 12–17 days (the charters only offer
+about 1 or 2 weeks, so this means the two-week trips).
 
 ## How it works
 
@@ -21,8 +22,9 @@ trips of 12–17 days (the charters only offer 8 or 15 days, so this means the 1
 ## Configuration
 
 `config.json` holds the departure window, trip length, destinations and the pause between requests.
-To add a destination, copy its path from the r.pl charter page URL, for example
-`/bilety-czarterowe/wietnam/phu-quoc`.
+To add a route, add an entry with a unique `id`, the departure airport code (`from`, e.g. `KTW`) and its
+name (`fromName`), and the path from the r.pl charter page URL, for example `/bilety-czarterowe/wietnam/phu-quoc`.
+Don't change the `id` of an existing route, or its price history starts over.
 
 Repository secrets (Settings → Secrets and variables → Actions):
 

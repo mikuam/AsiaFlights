@@ -10,6 +10,7 @@
       "name": "Bangkok",
       "country": "Tajlandia",
       "from": "POZ",
+      "fromName": "Poznań",
       "path": "/bilety-czarterowe/tajlandia/bangkok"
     },
     {
@@ -17,6 +18,31 @@
       "name": "Phu Quoc",
       "country": "Wietnam",
       "from": "POZ",
+      "fromName": "Poznań",
+      "path": "/bilety-czarterowe/wietnam/phu-quoc"
+    },
+    {
+      "id": "ktw-bkk",
+      "name": "Bangkok",
+      "country": "Tajlandia",
+      "from": "KTW",
+      "fromName": "Katowice",
+      "path": "/bilety-czarterowe/tajlandia/bangkok"
+    },
+    {
+      "id": "ktw-hkt",
+      "name": "Phuket",
+      "country": "Tajlandia",
+      "from": "KTW",
+      "fromName": "Katowice",
+      "path": "/bilety-czarterowe/tajlandia/phuket"
+    },
+    {
+      "id": "ktw-pqc",
+      "name": "Phu Quoc",
+      "country": "Wietnam",
+      "from": "KTW",
+      "fromName": "Katowice",
       "path": "/bilety-czarterowe/wietnam/phu-quoc"
     }
   ]
