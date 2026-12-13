@@ -1,0 +1,762 @@
+{
+ "version": 1,
+ "meta": {
+  "departureFrom": "2027-01-01",
+  "departureTo": "2027-02-28",
+  "tripDays": {
+   "min": 12,
+   "max": 17
+  },
+  "staleAfterHours": 3,
+  "travellers": 5,
+  "destinations": [
+   {
+    "id": "bkk",
+    "name": "Bangkok",
+    "country": "Tajlandia",
+    "from": "POZ",
+    "path": "/bilety-czarterowe/tajlandia/bangkok"
+   },
+   {
+    "id": "pqc",
+    "name": "Phu Quoc",
+    "country": "Wietnam",
+    "from": "POZ",
+    "path": "/bilety-czarterowe/wietnam/phu-quoc"
+   }
+  ]
+ },
+ "lastRun": "2026-12-13T11:50:05.870Z",
+ "destinations": {
+  "bkk": {
+   "cheapestKey": "bkk:2027-01-08:2027-01-23",
+   "lastSuccess": "2026-12-13T11:50:05.870Z",
+   "lastError": null,
+   "tripsFound": 8,
+   "departuresChecked": 9
+  },
+  "pqc": {
+   "cheapestKey": "pqc:2027-02-28:2027-03-15",
+   "lastSuccess": "2026-12-13T11:50:05.870Z",
+   "lastError": null,
+   "tripsFound": 9,
+   "departuresChecked": 9
+  }
+ },
+ "trips": {
+  "bkk:2027-01-08:2027-01-23": {
+   "destination": "bkk",
+   "out": "2027-01-08",
+   "ret": "2027-01-23",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 3699,
+    "total": 18495
+   },
+   "min": {
+    "pp": 3699,
+    "total": 18495,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-01-08&idWylot=287991_433854&idPrzylot=287991_433834",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1240,
+   "returnPrice": 2459,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 3699,
+     "total": 18495
+    }
+   ]
+  },
+  "bkk:2027-01-15:2027-01-30": {
+   "destination": "bkk",
+   "out": "2027-01-15",
+   "ret": "2027-01-30",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 6199,
+    "total": 30995
+   },
+   "min": {
+    "pp": 6199,
+    "total": 30995,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-01-15&idWylot=287993_433855&idPrzylot=287993_433835",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2480,
+   "returnPrice": 3719,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 6199,
+     "total": 30995
+    }
+   ]
+  },
+  "bkk:2027-01-22:2027-02-06": {
+   "destination": "bkk",
+   "out": "2027-01-22",
+   "ret": "2027-02-06",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 3999,
+    "total": 19995
+   },
+   "min": {
+    "pp": 3999,
+    "total": 19995,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-01-22&idWylot=287995_433856&idPrzylot=287995_433836",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1300,
+   "returnPrice": 2699,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 3999,
+     "total": 19995
+    }
+   ]
+  },
+  "bkk:2027-01-29:2027-02-13": {
+   "destination": "bkk",
+   "out": "2027-01-29",
+   "ret": "2027-02-13",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 5999,
+    "total": 29995
+   },
+   "min": {
+    "pp": 5999,
+    "total": 29995,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-01-29&idWylot=287997_433857&idPrzylot=287997_433837",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 3599,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 5999,
+     "total": 29995
+    }
+   ]
+  },
+  "bkk:2027-02-05:2027-02-20": {
+   "destination": "bkk",
+   "out": "2027-02-05",
+   "ret": "2027-02-20",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 4749,
+    "total": 23745
+   },
+   "min": {
+    "pp": 4749,
+    "total": 23745,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-02-05&idWylot=287999_433858&idPrzylot=287999_433838",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1600,
+   "returnPrice": 3149,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 4749,
+     "total": 23745
+    }
+   ]
+  },
+  "bkk:2027-02-12:2027-02-27": {
+   "destination": "bkk",
+   "out": "2027-02-12",
+   "ret": "2027-02-27",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 6699,
+    "total": 33495
+   },
+   "min": {
+    "pp": 6699,
+    "total": 33495,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-02-12&idWylot=288001_433859&idPrzylot=288001_433839",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2480,
+   "returnPrice": 4219,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 6699,
+     "total": 33495
+    }
+   ]
+  },
+  "bkk:2027-02-19:2027-03-06": {
+   "destination": "bkk",
+   "out": "2027-02-19",
+   "ret": "2027-03-06",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 5099,
+    "total": 25495
+   },
+   "min": {
+    "pp": 5099,
+    "total": 25495,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-02-19&idWylot=288003_433860&idPrzylot=288003_433840",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2040,
+   "returnPrice": 3059,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 5099,
+     "total": 25495
+    }
+   ]
+  },
+  "bkk:2027-02-26:2027-03-13": {
+   "destination": "bkk",
+   "out": "2027-02-26",
+   "ret": "2027-03-13",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 4349,
+    "total": 21745
+   },
+   "min": {
+    "pp": 4349,
+    "total": 21745,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-02-26&idWylot=288005_433861&idPrzylot=288005_433841",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7609",
+    "departureTime": "16:45",
+    "arrivalTime": "09:35",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7610",
+    "departureTime": "11:35",
+    "arrivalTime": "20:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1640,
+   "returnPrice": 2709,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 4349,
+     "total": 21745
+    }
+   ]
+  },
+  "pqc:2027-01-03:2027-01-18": {
+   "destination": "pqc",
+   "out": "2027-01-03",
+   "ret": "2027-01-18",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 4549,
+    "total": 22745
+   },
+   "min": {
+    "pp": 4549,
+    "total": 22745,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-03&idWylot=287512_433809&idPrzylot=287512_433789",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1600,
+   "returnPrice": 2949,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 4549,
+     "total": 22745
+    }
+   ]
+  },
+  "pqc:2027-01-10:2027-01-25": {
+   "destination": "pqc",
+   "out": "2027-01-10",
+   "ret": "2027-01-25",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 5449,
+    "total": 27245
+   },
+   "min": {
+    "pp": 5449,
+    "total": 27245,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-10&idWylot=287516_433810&idPrzylot=287516_433790",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1560,
+   "returnPrice": 3889,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 5449,
+     "total": 27245
+    }
+   ]
+  },
+  "pqc:2027-01-17:2027-02-01": {
+   "destination": "pqc",
+   "out": "2027-01-17",
+   "ret": "2027-02-01",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 5550,
+    "total": 27750
+   },
+   "min": {
+    "pp": 5550,
+    "total": 27750,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-17&idWylot=287520_433811&idPrzylot=287520_433791",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1780,
+   "returnPrice": 3770,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 5550,
+     "total": 27750
+    }
+   ]
+  },
+  "pqc:2027-01-24:2027-02-08": {
+   "destination": "pqc",
+   "out": "2027-01-24",
+   "ret": "2027-02-08",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 5299,
+    "total": 26495
+   },
+   "min": {
+    "pp": 5299,
+    "total": 26495,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-24&idWylot=287524_433812&idPrzylot=287524_433792",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1780,
+   "returnPrice": 3519,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 5299,
+     "total": 26495
+    }
+   ]
+  },
+  "pqc:2027-01-31:2027-02-15": {
+   "destination": "pqc",
+   "out": "2027-01-31",
+   "ret": "2027-02-15",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 4999,
+    "total": 24995
+   },
+   "min": {
+    "pp": 4999,
+    "total": 24995,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-31&idWylot=287528_433813&idPrzylot=287528_433793",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1980,
+   "returnPrice": 3019,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 4999,
+     "total": 24995
+    }
+   ]
+  },
+  "pqc:2027-02-07:2027-02-22": {
+   "destination": "pqc",
+   "out": "2027-02-07",
+   "ret": "2027-02-22",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 5499,
+    "total": 27495
+   },
+   "min": {
+    "pp": 5499,
+    "total": 27495,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-02-07&idWylot=287532_433814&idPrzylot=287532_433794",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1580,
+   "returnPrice": 3919,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 5499,
+     "total": 27495
+    }
+   ]
+  },
+  "pqc:2027-02-14:2027-03-01": {
+   "destination": "pqc",
+   "out": "2027-02-14",
+   "ret": "2027-03-01",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 7500,
+    "total": 37500
+   },
+   "min": {
+    "pp": 7500,
+    "total": 37500,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-02-14&idWylot=287536_433815&idPrzylot=287536_433795",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 2400,
+   "returnPrice": 5100,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 7500,
+     "total": 37500
+    }
+   ]
+  },
+  "pqc:2027-02-21:2027-03-08": {
+   "destination": "pqc",
+   "out": "2027-02-21",
+   "ret": "2027-03-08",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 4499,
+    "total": 22495
+   },
+   "min": {
+    "pp": 4499,
+    "total": 22495,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-02-21&idWylot=287540_433816&idPrzylot=287540_433796",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1800,
+   "returnPrice": 2699,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 4499,
+     "total": 22495
+    }
+   ]
+  },
+  "pqc:2027-02-28:2027-03-15": {
+   "destination": "pqc",
+   "out": "2027-02-28",
+   "ret": "2027-03-15",
+   "days": 15,
+   "firstSeen": "2026-12-13T11:50:05.870Z",
+   "lastSeen": "2026-12-13T11:50:05.870Z",
+   "available": true,
+   "current": {
+    "pp": 4049,
+    "total": 20245
+   },
+   "min": {
+    "pp": 4049,
+    "total": 20245,
+    "at": "2026-12-13T11:50:05.870Z"
+   },
+   "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-02-28&idWylot=287544_433817&idPrzylot=287544_433797",
+   "outbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7507",
+    "departureTime": "15:40",
+    "arrivalTime": "09:00",
+    "arrivalDayOffset": 1
+   },
+   "inbound": {
+    "carrier": "World2Fly",
+    "flightNumber": "WFL7508",
+    "departureTime": "12:00",
+    "arrivalTime": "21:10",
+    "arrivalDayOffset": 0
+   },
+   "outboundPrice": 1560,
+   "returnPrice": 2489,
+   "history": [
+    {
+     "t": "2026-12-13T11:50:05.870Z",
+     "pp": 4049,
+     "total": 20245
+    }
+   ]
+  }
+ }
+}
