@@ -1,0 +1,23 @@
+{
+  "departureFrom": "2027-01-01",
+  "departureTo": "2027-02-28",
+  "tripDays": { "min": 12, "max": 17 },
+  "staleAfterHours": 3,
+  "requestDelayMs": 1500,
+  "destinations": [
+    {
+      "id": "bkk",
+      "name": "Bangkok",
+      "country": "Tajlandia",
+      "from": "POZ",
+      "path": "/bilety-czarterowe/tajlandia/bangkok"
+    },
+    {
+      "id": "pqc",
+      "name": "Phu Quoc",
+      "country": "Wietnam",
+      "from": "POZ",
+      "path": "/bilety-czarterowe/wietnam/phu-quoc"
+    }
+  ]
+}

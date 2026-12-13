@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Charter flight price monitor</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.3/dist/chart.umd.min.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1>Charter flight price monitor</h1>
+      <p id="summary" class="muted">Loading…</p>
+      <p id="status"></p>
+    </header>
+    <main id="destinations"></main>
+    <footer class="muted">
+      Prices from <a href="https://r.pl/bilety-czarterowe">r.pl charter flights</a>, checked hourly by GitHub Actions.
+      Prices per person include the outbound and return flight.
+    </footer>
+  </body>
+</html>

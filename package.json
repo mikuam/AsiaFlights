@@ -1,0 +1,20 @@
+{
+  "name": "asia-flights-monitor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monitors Rainbow (r.pl) charter flight prices from Poznań and publishes a dashboard",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --env-file-if-exists=.env src/check.js",
+    "test-email": "node --env-file-if-exists=.env src/check.js --test-email",
+    "serve": "node scripts/serve.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "devalue": "^6.0.4",
+    "nodemailer": "^10.6.6"
+  }
+}

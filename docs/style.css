@@ -1,0 +1,142 @@
+:root {
+  --bg: #f6f7fb;
+  --card: #fff;
+  --text: #1f2933;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #0f766e;
+  --down: #15803d;
+  --up: #b91c1c;
+  --warn-bg: #fff7ed;
+  --warn-border: #fdba74;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.5 "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+}
+
+header,
+main,
+footer {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 21px;
+}
+
+a {
+  color: var(--accent);
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.warning {
+  padding: 10px 14px;
+  border: 1px solid var(--warn-border);
+  border-radius: 8px;
+  background: var(--warn-bg);
+}
+
+section.destination {
+  margin: 24px 0;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.best {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 32px;
+  align-items: baseline;
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border-radius: 10px;
+  background: #ecfdf5;
+}
+
+.best .price {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  white-space: nowrap;
+}
+
+th,
+td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+td.num,
+th.num {
+  text-align: right;
+}
+
+tr.cheapest td {
+  font-weight: 600;
+}
+
+tr.unavailable td {
+  color: var(--muted);
+  text-decoration: line-through;
+}
+
+tr.unavailable td:last-child,
+tr.unavailable td:nth-last-child(2) {
+  text-decoration: none;
+}
+
+.down {
+  color: var(--down);
+}
+
+.up {
+  color: var(--up);
+}
+
+.chart {
+  position: relative;
+  height: 300px;
+  margin-top: 20px;
+}
+
+footer {
+  margin-top: 24px;
+  font-size: 13px;
+}
