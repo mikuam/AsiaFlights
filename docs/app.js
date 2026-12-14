@@ -15,8 +15,17 @@ function ago(iso) {
   return hours < 48 ? `${hours} h ago` : `${Math.round(hours / 24)} days ago`;
 }
 
+// On GitHub Pages, read prices straight from the repository so new prices don't require a redeploy.
+function dataUrl() {
+  const { hostname, pathname } = window.location;
+  const repo = pathname.split('/').filter(Boolean)[0];
+  if (!hostname.endsWith('.github.io') || !repo) return 'data/data.json';
+  const owner = hostname.slice(0, -'.github.io'.length);
+  return `https://raw.githubusercontent.com/${owner}/${repo}/main/docs/data/data.json`;
+}
+
 async function load() {
-  const response = await fetch(`data/data.json?t=${Date.now()}`, { cache: 'no-store' });
+  const response = await fetch(`${dataUrl()}?t=${Date.now()}`, { cache: 'no-store' });
   if (response.status === 404) return null;
   if (!response.ok) throw new Error(`Could not load price data (HTTP ${response.status}).`);
   return response.json();

@@ -9,13 +9,17 @@ about 1 or 2 weeks, so this means the two-week trips).
 
 ## How it works
 
-- `.github/workflows/monitor.yml` runs every hour (at minute 17) on GitHub Actions.
+- `.github/workflows/monitor.yml` runs every hour (at minute 17) on GitHub Actions and only checks prices.
 - `src/check.js` loads one r.pl page per departure date and reads the flight data embedded in the page.
   A trip's price per person is the outbound price plus the return price; the total comes from r.pl.
-- Prices are saved to `docs/data/data.json`. A new history point is stored only when a price changes.
+- Prices are saved to `docs/data/data.json` and committed. A new history point is stored only when a price changes.
 - An email is sent when a trip reaches a new lowest price, the cheapest trip changes, or a trip appears
   or comes back. Price rises alone don't send email.
-- The dashboard (`docs/`) is a static page that reads `docs/data/data.json`.
+- The dashboard (`docs/`) is a static page. On GitHub Pages it reads `docs/data/data.json` directly from the
+  repository (`raw.githubusercontent.com`), so new prices appear without redeploying the page. GitHub caches that
+  file for up to 5 minutes. Locally (`npm run serve`) it reads the local file.
+- `.github/workflows/pages.yml` publishes the dashboard only when the page files in `docs/` change, or when
+  started by hand.
 - If a check fails, the workflow run fails (GitHub emails you about failed runs) and the dashboard shows
   a warning. It also warns when prices are more than 3 hours old.
 
