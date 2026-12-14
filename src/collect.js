@@ -21,11 +21,13 @@ export async function collectTrips(destination, options) {
     .filter((date) => date >= departureFrom && date <= departureTo);
 
   const trips = new Map();
+  let returnFlightsSeen = 0;
   for (const date of departureDates) {
     let page = await load({ date });
     const day = page.departures.find((d) => d.date === date);
     if (!day) throw new Error(`${destination.name}: departure ${date} disappeared while checking.`);
 
+    returnFlightsSeen += page.returns.length;
     addTrips(trips, destination, day, page.returns, tripDays);
 
     // The page lists returns for one outbound flight; when a day has several, load the others explicitly.
@@ -37,7 +39,7 @@ export async function collectTrips(destination, options) {
     }
   }
 
-  return { trips: [...trips.values()], departuresChecked: departureDates.length };
+  return { trips: [...trips.values()], departuresChecked: departureDates.length, returnFlightsSeen };
 }
 
 function addTrips(trips, destination, day, returns, tripDays) {

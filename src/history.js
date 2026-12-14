@@ -12,7 +12,8 @@ export function applyResults(data, destinationId, trips, now) {
   const events = [];
   const today = now.slice(0, 10);
   const known = Object.values(data.trips).filter((t) => t.destination === destinationId);
-  const isFirstCheck = known.length === 0;
+  // A route checked before with no trips is not a first check, so trips appearing later still alert.
+  const isFirstCheck = known.length === 0 && !data.destinations[destinationId]?.lastSuccess;
   const seen = new Set();
 
   for (const trip of trips) {

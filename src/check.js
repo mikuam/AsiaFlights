@@ -62,8 +62,9 @@ async function main() {
         birthDates,
         delayMs: config.requestDelayMs,
       });
-      if (result.trips.length === 0 && result.departuresChecked > 0) {
-        throw new Error(`No ${config.tripDays.min}-${config.tripDays.max} day trips found for ${result.departuresChecked} departures.`);
+      // Departures with no return flights at all suggest the page format changed, not that trips sold out.
+      if (result.departuresChecked > 0 && result.returnFlightsSeen === 0) {
+        throw new Error(`No return flights found for ${result.departuresChecked} departures; the site format may have changed.`);
       }
       events.push(...applyResults(data, destination.id, result.trips, now));
       Object.assign(state, {

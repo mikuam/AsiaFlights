@@ -44,6 +44,22 @@
       "from": "KTW",
       "fromName": "Katowice",
       "path": "/bilety-czarterowe/wietnam/phu-quoc"
+    },
+    {
+      "id": "ktw-cun",
+      "name": "Cancun",
+      "country": "Meksyk",
+      "from": "KTW",
+      "fromName": "Katowice",
+      "path": "/bilety-czarterowe/meksyk/cancun"
+    },
+    {
+      "id": "ktw-pvr",
+      "name": "Puerto Vallarta",
+      "country": "Meksyk",
+      "from": "KTW",
+      "fromName": "Katowice",
+      "path": "/bilety-czarterowe/meksyk/puerto-vallarta"
     }
   ]
 }

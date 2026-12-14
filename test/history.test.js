@@ -29,6 +29,16 @@ test('alerts on a new low and a new cheapest trip, but not on a price rise', () 
   assert.equal(data.trips['bkk:2027-01-22:2027-02-06'].lastSeen, '2026-12-13T13:00:00Z');
 });
 
+test('alerts when trips first appear on a route that had none', () => {
+  const data = emptyData();
+  assert.deepEqual(applyResults(data, 'bkk', [], '2026-12-13T10:00:00Z'), []);
+  data.destinations.bkk.lastSuccess = '2026-12-13T10:00:00Z';
+
+  const appeared = applyResults(data, 'bkk', [trip('2027-01-08', '2027-01-23', 3699)], '2026-12-13T11:00:00Z');
+  assert.deepEqual(types(appeared), ['newTrip:bkk:2027-01-08:2027-01-23']);
+  assert.equal(shouldAlert(appeared), true);
+});
+
 test('marks disappeared trips as sold out and alerts when they return', () => {
   const data = emptyData();
   applyResults(data, 'bkk', [trip('2027-01-08', '2027-01-23', 3699), trip('2027-01-22', '2027-02-06', 3999)], '2026-12-13T10:00:00Z');
