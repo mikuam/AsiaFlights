@@ -16,9 +16,7 @@ on:
       - '**.md'
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: price-check
@@ -28,9 +26,10 @@ jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    permissions:
+      contents: write
+    outputs:
+      artifact: ${{ steps.uploaded.outputs.artifact }}
     steps:
       - uses: actions/checkout@v7
 
@@ -69,18 +68,44 @@ jobs:
             git push
           fi
 
-      - uses: actions/configure-pages@v6
-
       - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
 
-      - name: Publish dashboard
-        id: deploy
-        uses: actions/deploy-pages@v5
+      - id: uploaded
+        run: echo "artifact=true" >> "$GITHUB_OUTPUT"
 
       - name: Report failed price check
         if: steps.prices.outcome == 'failure'
         run: |
           echo "::error::The price check failed. See the 'Check prices' step log."
           exit 1
+
+  # Separate job: deploy-pages can miss an artifact uploaded moments earlier in the same job (actions/deploy-pages#451).
+  deploy:
+    needs: check
+    if: ${{ !cancelled() && needs.check.outputs.artifact == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+
+      - name: Publish dashboard
+        id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+
+      - name: Wait before retrying
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+
+      - name: Publish dashboard (retry)
+        id: retry
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
