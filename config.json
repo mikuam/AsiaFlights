@@ -54,6 +54,14 @@
       "path": "/bilety-czarterowe/meksyk/cancun"
     },
     {
+      "id": "waw-cun",
+      "name": "Cancun",
+      "country": "Meksyk",
+      "from": "WAW",
+      "fromName": "Warszawa",
+      "path": "/bilety-czarterowe/meksyk/cancun"
+    },
+    {
       "id": "ktw-pvr",
       "name": "Puerto Vallarta",
       "country": "Meksyk",
