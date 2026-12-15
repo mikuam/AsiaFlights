@@ -68,6 +68,14 @@
       "from": "KTW",
       "fromName": "Katowice",
       "path": "/bilety-czarterowe/meksyk/puerto-vallarta"
+    },
+    {
+      "id": "waw-pen",
+      "name": "Penang",
+      "country": "Malezja",
+      "from": "WAW",
+      "fromName": "Warszawa",
+      "path": "/bilety-czarterowe/malezja/penang"
     }
   ]
 }
