@@ -1,5 +1,5 @@
 {
-  "departureFrom": "2027-01-01",
+  "departureFrom": "2026-12-26",
   "departureTo": "2027-02-28",
   "tripDays": { "min": 12, "max": 17 },
   "staleAfterHours": 3,

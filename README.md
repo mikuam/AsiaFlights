@@ -5,7 +5,7 @@ keeps a price history, emails you when prices drop and publishes a dashboard on 
 
 Monitored now: **Poznań → Bangkok**, **Poznań → Phu Quoc**, **Katowice → Bangkok**, **Katowice → Phuket**,
 **Katowice → Phu Quoc**, **Katowice → Cancun**, **Warszawa → Cancun**, **Katowice → Puerto Vallarta**
-and **Warszawa → Penang**, departures 1 Jan – 28 Feb 2027,
+and **Warszawa → Penang**, departures 26 Dec 2026 – 28 Feb 2027,
 trips of 12–17 days (the charters only offer about 1 or 2 weeks, so this means the two-week trips).
 
 ## How it works
