@@ -84,71 +84,71 @@
    }
   ]
  },
- "lastRun": "2026-12-22T11:05:26.620Z",
+ "lastRun": "2026-12-22T12:05:46.023Z",
  "destinations": {
   "bkk": {
-   "cheapestKey": null,
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "cheapestKey": "bkk:2027-02-26:2027-03-13",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
-   "tripsFound": 0,
-   "departuresChecked": 0
+   "tripsFound": 8,
+   "departuresChecked": 8
   },
   "pqc": {
-   "cheapestKey": null,
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "cheapestKey": "pqc:2027-02-28:2027-03-15",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
-   "tripsFound": 0,
-   "departuresChecked": 0
+   "tripsFound": 10,
+   "departuresChecked": 10
   },
   "ktw-bkk": {
-   "cheapestKey": null,
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "cheapestKey": "ktw-bkk:2027-01-09:2027-01-24",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
-   "tripsFound": 0,
-   "departuresChecked": 0,
+   "tripsFound": 10,
+   "departuresChecked": 10,
    "lastErrorAt": "2026-12-20T08:00:02.754Z"
   },
   "ktw-hkt": {
-   "cheapestKey": null,
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "cheapestKey": "ktw-hkt:2027-02-19:2027-03-06",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
-   "tripsFound": 0,
-   "departuresChecked": 0
+   "tripsFound": 7,
+   "departuresChecked": 9
   },
   "ktw-pqc": {
-   "cheapestKey": null,
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "cheapestKey": "ktw-pqc:2027-02-21:2027-03-08",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
-   "tripsFound": 0,
-   "departuresChecked": 0,
+   "tripsFound": 9,
+   "departuresChecked": 9,
    "lastErrorAt": "2026-12-16T11:33:09.628Z"
   },
   "ktw-cun": {
    "cheapestKey": null,
-   "lastSuccess": "2026-12-22T09:12:14.744Z",
-   "lastError": "Flight lists (wyloty/przyloty) missing from the page data; the site format may have changed.",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
+   "lastError": null,
    "tripsFound": 0,
    "departuresChecked": 1,
    "lastErrorAt": "2026-12-22T11:05:26.620Z"
   },
   "ktw-pvr": {
    "cheapestKey": "ktw-pvr:2026-12-31:2027-01-14",
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
    "tripsFound": 4,
    "departuresChecked": 9
   },
   "waw-cun": {
    "cheapestKey": "waw-cun:2027-01-03:2027-01-17",
-   "lastSuccess": "2026-12-22T09:12:14.744Z",
-   "lastError": "The operation was aborted due to timeout",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
+   "lastError": null,
    "tripsFound": 5,
    "departuresChecked": 9,
    "lastErrorAt": "2026-12-22T11:05:26.620Z"
   },
   "waw-pen": {
    "cheapestKey": "waw-pen:2026-12-30:2027-01-14",
-   "lastSuccess": "2026-12-22T11:05:26.620Z",
+   "lastSuccess": "2026-12-22T12:05:46.023Z",
    "lastError": null,
    "tripsFound": 9,
    "departuresChecked": 9
@@ -161,8 +161,8 @@
    "ret": "2027-01-23",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4949,
     "total": 24745
@@ -237,6 +237,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4949,
+     "total": 24745
     }
    ]
   },
@@ -246,8 +251,8 @@
    "ret": "2027-01-30",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6199,
     "total": 30995
@@ -283,6 +288,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6199,
+     "total": 30995
     }
    ]
   },
@@ -358,8 +368,8 @@
    "ret": "2027-02-13",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5999,
     "total": 29995
@@ -395,6 +405,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5999,
+     "total": 29995
     }
    ]
   },
@@ -404,8 +419,8 @@
    "ret": "2027-02-20",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4099,
     "total": 20495
@@ -456,6 +471,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4099,
+     "total": 20495
     }
    ]
   },
@@ -465,8 +485,8 @@
    "ret": "2027-02-27",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6699,
     "total": 33495
@@ -502,6 +522,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6699,
+     "total": 33495
     }
    ]
   },
@@ -511,8 +536,8 @@
    "ret": "2027-03-06",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4599,
     "total": 22995
@@ -558,6 +583,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4599,
+     "total": 22995
     }
    ]
   },
@@ -567,8 +597,8 @@
    "ret": "2027-03-13",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 3899,
     "total": 19495
@@ -619,6 +649,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 3899,
+     "total": 19495
     }
    ]
   },
@@ -628,8 +663,8 @@
    "ret": "2027-01-18",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5499,
     "total": 27495
@@ -670,6 +705,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5499,
+     "total": 27495
     }
    ]
   },
@@ -679,8 +719,8 @@
    "ret": "2027-01-25",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5449,
     "total": 27245
@@ -716,6 +756,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5449,
+     "total": 27245
     }
    ]
   },
@@ -725,8 +770,8 @@
    "ret": "2027-02-01",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5500,
     "total": 27500
@@ -767,6 +812,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5500,
+     "total": 27500
     }
    ]
   },
@@ -776,8 +826,8 @@
    "ret": "2027-02-08",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5299,
     "total": 26495
@@ -813,6 +863,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5299,
+     "total": 26495
     }
    ]
   },
@@ -822,8 +877,8 @@
    "ret": "2027-02-15",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4999,
     "total": 24995
@@ -859,6 +914,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4999,
+     "total": 24995
     }
    ]
   },
@@ -868,8 +928,8 @@
    "ret": "2027-02-22",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5499,
     "total": 27495
@@ -905,6 +965,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5499,
+     "total": 27495
     }
    ]
   },
@@ -914,8 +979,8 @@
    "ret": "2027-03-01",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 7500,
     "total": 37500
@@ -951,6 +1016,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 7500,
+     "total": 37500
     }
    ]
   },
@@ -960,8 +1030,8 @@
    "ret": "2027-03-08",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4499,
     "total": 22495
@@ -997,6 +1067,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4499,
+     "total": 22495
     }
    ]
   },
@@ -1006,8 +1081,8 @@
    "ret": "2027-03-15",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4099,
     "total": 20495
@@ -1048,6 +1123,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4099,
+     "total": 20495
     }
    ]
   },
@@ -1057,8 +1137,8 @@
    "ret": "2027-01-17",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5199,
     "total": 25995
@@ -1124,6 +1204,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5199,
+     "total": 25995
     }
    ]
   },
@@ -1133,8 +1218,8 @@
    "ret": "2027-01-24",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4599,
     "total": 22995
@@ -1200,6 +1285,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4599,
+     "total": 22995
     }
    ]
   },
@@ -1209,8 +1299,8 @@
    "ret": "2027-01-31",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5599,
     "total": 27995
@@ -1261,6 +1351,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5599,
+     "total": 27995
     }
    ]
   },
@@ -1270,8 +1365,8 @@
    "ret": "2027-02-07",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 4599,
     "total": 22995
@@ -1341,6 +1436,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4599,
+     "total": 22995
     }
    ]
   },
@@ -1350,11 +1450,11 @@
    "ret": "2027-02-14",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-21T16:11:33.605Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
-    "pp": 4349,
-    "total": 21745
+    "pp": 4749,
+    "total": 23745
    },
    "min": {
     "pp": 4199,
@@ -1376,8 +1476,8 @@
     "arrivalTime": "17:50",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 1740,
-   "returnPrice": 2609,
+   "outboundPrice": 1900,
+   "returnPrice": 2849,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1441,6 +1541,11 @@
     {
      "t": "2026-12-21T18:53:26.216Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 4749,
+     "total": 23745
     }
    ]
   },
@@ -1450,8 +1555,8 @@
    "ret": "2027-02-21",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6499,
     "total": 32495
@@ -1492,6 +1597,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6499,
+     "total": 32495
     }
    ]
   },
@@ -1501,8 +1611,8 @@
    "ret": "2027-02-28",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6349,
     "total": 31745
@@ -1553,6 +1663,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6349,
+     "total": 31745
     }
    ]
   },
@@ -1562,8 +1677,8 @@
    "ret": "2027-03-07",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6049,
     "total": 30245
@@ -1604,6 +1719,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6049,
+     "total": 30245
     }
    ]
   },
@@ -1613,8 +1733,8 @@
    "ret": "2027-03-14",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5049,
     "total": 25245
@@ -1660,6 +1780,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5049,
+     "total": 25245
     }
    ]
   },
@@ -1669,8 +1794,8 @@
    "ret": "2027-01-16",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 7549,
     "total": 37745
@@ -1711,6 +1836,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 7549,
+     "total": 37745
     }
    ]
   },
@@ -1720,8 +1850,8 @@
    "ret": "2027-01-23",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6199,
     "total": 30995
@@ -1790,6 +1920,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6199,
+     "total": 30995
     }
    ]
   },
@@ -1850,8 +1985,8 @@
    "ret": "2027-02-06",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6149,
     "total": 30745
@@ -1887,6 +2022,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6149,
+     "total": 30745
     }
    ]
   },
@@ -1896,8 +2036,8 @@
    "ret": "2027-02-20",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6049,
     "total": 30245
@@ -1933,6 +2073,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6049,
+     "total": 30245
     }
    ]
   },
@@ -1942,8 +2087,8 @@
    "ret": "2027-02-27",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6949,
     "total": 34745
@@ -1984,6 +2129,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6949,
+     "total": 34745
     }
    ]
   },
@@ -1993,8 +2143,8 @@
    "ret": "2027-03-06",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5749,
     "total": 28745
@@ -2030,6 +2180,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5749,
+     "total": 28745
     }
    ]
   },
@@ -2039,8 +2194,8 @@
    "ret": "2027-03-13",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5749,
     "total": 28745
@@ -2076,6 +2231,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5749,
+     "total": 28745
     }
    ]
   },
@@ -2085,8 +2245,8 @@
    "ret": "2027-01-18",
    "days": 14,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 7499,
     "total": 37495
@@ -2127,6 +2287,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 7499,
+     "total": 37495
     }
    ]
   },
@@ -2136,8 +2301,8 @@
    "ret": "2027-01-25",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6449,
     "total": 32245
@@ -2183,6 +2348,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6449,
+     "total": 32245
     }
    ]
   },
@@ -2192,8 +2362,8 @@
    "ret": "2027-02-01",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6199,
     "total": 30995
@@ -2229,6 +2399,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6199,
+     "total": 30995
     }
    ]
   },
@@ -2238,8 +2413,8 @@
    "ret": "2027-02-08",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6099,
     "total": 30495
@@ -2275,6 +2450,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6099,
+     "total": 30495
     }
    ]
   },
@@ -2284,8 +2464,8 @@
    "ret": "2027-02-15",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6149,
     "total": 30745
@@ -2321,6 +2501,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6149,
+     "total": 30745
     }
    ]
   },
@@ -2330,8 +2515,8 @@
    "ret": "2027-02-22",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 6049,
     "total": 30245
@@ -2372,6 +2557,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 6049,
+     "total": 30245
     }
    ]
   },
@@ -2381,8 +2571,8 @@
    "ret": "2027-03-01",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 7999,
     "total": 39995
@@ -2418,6 +2608,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 7999,
+     "total": 39995
     }
    ]
   },
@@ -2427,8 +2622,8 @@
    "ret": "2027-03-08",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5499,
     "total": 27495
@@ -2464,6 +2659,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5499,
+     "total": 27495
     }
    ]
   },
@@ -2473,8 +2673,8 @@
    "ret": "2027-03-15",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5499,
     "total": 27495
@@ -2510,6 +2710,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5499,
+     "total": 27495
     }
    ]
   },
@@ -2519,7 +2724,7 @@
    "ret": "2027-01-21",
    "days": 14,
    "firstSeen": "2026-12-14T19:09:15.487Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -2545,8 +2750,8 @@
     "arrivalTime": "09:10",
     "arrivalDayOffset": 1
    },
-   "outboundPrice": 2400,
-   "returnPrice": 3599,
+   "outboundPrice": 1320,
+   "returnPrice": 4679,
    "history": [
     {
      "t": "2026-12-14T19:09:15.487Z",
@@ -2571,7 +2776,7 @@
    "ret": "2027-03-04",
    "days": 14,
    "firstSeen": "2026-12-14T19:09:15.487Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 6299,
@@ -2724,7 +2929,7 @@
    "ret": "2027-03-07",
    "days": 14,
    "firstSeen": "2026-12-14T19:25:16.618Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 7799,
@@ -2771,7 +2976,7 @@
    "ret": "2027-03-14",
    "days": 14,
    "firstSeen": "2026-12-14T19:25:16.618Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 7399,
@@ -2813,7 +3018,7 @@
    "ret": "2027-01-17",
    "days": 14,
    "firstSeen": "2026-12-15T08:00:32.585Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 6199,
@@ -2864,7 +3069,7 @@
    "ret": "2027-01-24",
    "days": 14,
    "firstSeen": "2026-12-15T08:00:32.585Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 6899,
@@ -2911,7 +3116,7 @@
    "ret": "2027-02-07",
    "days": 14,
    "firstSeen": "2026-12-15T08:00:32.585Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 6899,
@@ -2958,7 +3163,7 @@
    "ret": "2027-01-21",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5599,
@@ -3015,7 +3220,7 @@
    "ret": "2027-01-28",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 7049,
@@ -3077,7 +3282,7 @@
    "ret": "2027-02-04",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -3119,7 +3324,7 @@
    "ret": "2027-02-11",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 6049,
@@ -3161,7 +3366,7 @@
    "ret": "2027-02-18",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -3203,7 +3408,7 @@
    "ret": "2027-02-25",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -3245,7 +3450,7 @@
    "ret": "2027-03-04",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -3287,7 +3492,7 @@
    "ret": "2027-03-11",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -3329,8 +3534,8 @@
    "ret": "2027-01-16",
    "days": 15,
    "firstSeen": "2026-12-17T12:14:20.195Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 5999,
     "total": 29995
@@ -3381,6 +3586,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 5999,
+     "total": 29995
     }
    ]
   },
@@ -3390,7 +3600,7 @@
    "ret": "2027-02-11",
    "days": 14,
    "firstSeen": "2026-12-17T16:17:38.275Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 6599,
@@ -3437,8 +3647,8 @@
    "ret": "2027-01-11",
    "days": 15,
    "firstSeen": "2026-12-19T16:57:35.817Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 7949,
     "total": 39745
@@ -3474,6 +3684,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 7949,
+     "total": 39745
     }
    ]
   },
@@ -3483,8 +3698,8 @@
    "ret": "2027-01-10",
    "days": 15,
    "firstSeen": "2026-12-19T16:57:35.817Z",
-   "lastSeen": "2026-12-22T09:12:14.744Z",
-   "available": false,
+   "lastSeen": "2026-12-22T12:05:46.023Z",
+   "available": true,
    "current": {
     "pp": 9149,
     "total": 45745
@@ -3520,6 +3735,11 @@
     {
      "t": "2026-12-22T11:05:26.620Z",
      "available": false
+    },
+    {
+     "t": "2026-12-22T12:05:46.023Z",
+     "pp": 9149,
+     "total": 45745
     }
    ]
   },
@@ -3529,7 +3749,7 @@
    "ret": "2027-01-14",
    "days": 14,
    "firstSeen": "2026-12-19T16:57:35.817Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 3999,
@@ -3555,8 +3775,8 @@
     "arrivalTime": "09:10",
     "arrivalDayOffset": 1
    },
-   "outboundPrice": 1600,
-   "returnPrice": 2399,
+   "outboundPrice": 1180,
+   "returnPrice": 2819,
    "history": [
     {
      "t": "2026-12-19T16:57:35.817Z",
@@ -3576,7 +3796,7 @@
    "ret": "2027-01-14",
    "days": 15,
    "firstSeen": "2026-12-19T16:57:35.817Z",
-   "lastSeen": "2026-12-22T11:05:26.620Z",
+   "lastSeen": "2026-12-22T12:05:46.023Z",
    "available": true,
    "current": {
     "pp": 3549,
