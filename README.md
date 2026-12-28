@@ -1,6 +1,6 @@
 # Charter flight price monitor
 
-Checks Rainbow ([r.pl](https://r.pl/bilety-czarterowe)) charter flight prices every hour,
+Checks Rainbow ([r.pl](https://r.pl/bilety-czarterowe)) charter flight prices on demand,
 keeps a price history, emails you when prices drop and publishes a dashboard on GitHub Pages.
 
 Monitored now: **Poznań → Bangkok**, **Poznań → Phu Quoc**, **Katowice → Bangkok**, **Katowice → Phuket**,
@@ -10,7 +10,7 @@ trips of 12–17 days (the charters only offer about 1 or 2 weeks, so this means
 
 ## How it works
 
-- `.github/workflows/monitor.yml` runs every hour (at minute 17) on GitHub Actions and only checks prices.
+- Run `.github/workflows/monitor.yml` manually from Actions → Check flight prices → Run workflow.
 - `src/check.js` loads one r.pl page per departure date and reads the flight data embedded in the page.
   A trip's price per person is the outbound price plus the return price; the total comes from r.pl.
 - Prices are saved to `docs/data/data.json` and committed. A new history point is stored only when a price changes.
@@ -71,6 +71,5 @@ ALERT_EMAIL_TO=you@gmail.com
 
 - r.pl has no public API. The checker reads data embedded in the page, so a site redesign can break it;
   this shows up as a failed run and a dashboard warning rather than wrong prices.
-- GitHub may start scheduled runs late or skip one at busy times.
 - The repository must be public for free GitHub Pages, so the price history is public.
   Traveller birth dates stay in secrets and are not written to the data file or booking links.
