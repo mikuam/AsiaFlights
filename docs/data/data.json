@@ -84,74 +84,74 @@
    }
   ]
  },
- "lastRun": "2026-12-28T06:13:16.808Z",
+ "lastRun": "2027-01-01T10:51:24.388Z",
  "destinations": {
   "bkk": {
    "cheapestKey": "bkk:2027-02-05:2027-02-20",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 7,
-   "departuresChecked": 8
+   "tripsFound": 4,
+   "departuresChecked": 5
   },
   "pqc": {
    "cheapestKey": "pqc:2027-02-28:2027-03-15",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 9,
+   "tripsFound": 8,
    "departuresChecked": 9
   },
   "ktw-bkk": {
-   "cheapestKey": "ktw-bkk:2027-01-23:2027-02-07",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "cheapestKey": "ktw-bkk:2027-01-09:2027-01-24",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 9,
-   "departuresChecked": 9,
+   "tripsFound": 7,
+   "departuresChecked": 7,
    "lastErrorAt": "2026-12-25T09:04:58.156Z"
   },
   "ktw-hkt": {
    "cheapestKey": "ktw-hkt:2027-02-19:2027-03-06",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 6,
-   "departuresChecked": 9
+   "tripsFound": 5,
+   "departuresChecked": 8
   },
   "ktw-pqc": {
-   "cheapestKey": "ktw-pqc:2027-02-21:2027-03-08",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "cheapestKey": "ktw-pqc:2027-01-04:2027-01-18",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 9,
+   "tripsFound": 8,
    "departuresChecked": 9,
    "lastErrorAt": "2026-12-16T11:33:09.628Z"
   },
   "ktw-cun": {
    "cheapestKey": null,
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
    "tripsFound": 0,
    "departuresChecked": 0,
    "lastErrorAt": "2026-12-22T11:05:26.620Z"
   },
   "ktw-pvr": {
-   "cheapestKey": "ktw-pvr:2026-12-31:2027-01-14",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "cheapestKey": "ktw-pvr:2027-01-07:2027-01-21",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 4,
-   "departuresChecked": 8,
+   "tripsFound": 3,
+   "departuresChecked": 5,
    "lastErrorAt": "2026-12-27T14:29:18.147Z"
   },
   "waw-cun": {
    "cheapestKey": "waw-cun:2027-01-03:2027-01-17",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
    "tripsFound": 7,
    "departuresChecked": 9,
    "lastErrorAt": "2026-12-22T11:05:26.620Z"
   },
   "waw-pen": {
-   "cheapestKey": "waw-pen:2027-01-06:2027-01-21",
-   "lastSuccess": "2026-12-28T06:13:16.808Z",
+   "cheapestKey": "waw-pen:2027-01-20:2027-02-04",
+   "lastSuccess": "2027-01-01T10:51:24.388Z",
    "lastError": null,
-   "tripsFound": 8,
+   "tripsFound": 7,
    "departuresChecked": 8,
    "lastErrorAt": "2026-12-26T09:49:47.871Z"
   }
@@ -164,7 +164,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 4949,
     "total": 24745
@@ -244,6 +244,10 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 4949,
      "total": 24745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -253,16 +257,16 @@
    "ret": "2027-01-30",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5999,
-    "total": 29995
+    "pp": 4899,
+    "total": 24495
    },
    "min": {
-    "pp": 5999,
-    "total": 29995,
-    "at": "2026-12-23T11:14:40.868Z"
+    "pp": 4899,
+    "total": 24495,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-01-15&idWylot=287993_433855&idPrzylot=287993_433835",
    "outbound": {
@@ -279,8 +283,8 @@
     "arrivalTime": "20:10",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2400,
-   "returnPrice": 3599,
+   "outboundPrice": 1960,
+   "returnPrice": 2939,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -300,6 +304,11 @@
      "t": "2026-12-23T11:14:40.868Z",
      "pp": 5999,
      "total": 29995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 4899,
+     "total": 24495
     }
    ]
   },
@@ -375,16 +384,16 @@
    "ret": "2027-02-13",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5699,
-    "total": 28495
+    "pp": 5399,
+    "total": 26995
    },
    "min": {
-    "pp": 5699,
-    "total": 28495,
-    "at": "2026-12-23T10:14:42.573Z"
+    "pp": 5399,
+    "total": 26995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-01-29&idWylot=287997_433857&idPrzylot=287997_433837",
    "outbound": {
@@ -401,8 +410,8 @@
     "arrivalTime": "20:10",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2280,
-   "returnPrice": 3419,
+   "outboundPrice": 2160,
+   "returnPrice": 3239,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -422,6 +431,11 @@
      "t": "2026-12-23T10:14:42.573Z",
      "pp": 5699,
      "total": 28495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5399,
+     "total": 26995
     }
    ]
   },
@@ -431,11 +445,11 @@
    "ret": "2027-02-20",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 4199,
-    "total": 20995
+    "pp": 4299,
+    "total": 21495
    },
    "min": {
     "pp": 4049,
@@ -457,8 +471,8 @@
     "arrivalTime": "20:10",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 1680,
-   "returnPrice": 2519,
+   "outboundPrice": 1720,
+   "returnPrice": 2579,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -502,6 +516,11 @@
      "t": "2026-12-23T17:14:52.299Z",
      "pp": 4199,
      "total": 20995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 4299,
+     "total": 21495
     }
    ]
   },
@@ -511,16 +530,16 @@
    "ret": "2027-02-27",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6449,
-    "total": 32245
+    "pp": 6199,
+    "total": 30995
    },
    "min": {
-    "pp": 6399,
-    "total": 31995,
-    "at": "2026-12-23T10:14:42.573Z"
+    "pp": 6199,
+    "total": 30995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=POZ&oneWay=false&data=2027-02-12&idWylot=288001_433859&idPrzylot=288001_433839",
    "outbound": {
@@ -537,8 +556,8 @@
     "arrivalTime": "20:10",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2360,
-   "returnPrice": 4089,
+   "outboundPrice": 2240,
+   "returnPrice": 3959,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -563,6 +582,11 @@
      "t": "2026-12-25T17:41:23.853Z",
      "pp": 6449,
      "total": 32245
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6199,
+     "total": 30995
     }
    ]
   },
@@ -573,7 +597,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 4349,
     "total": 21745
@@ -634,6 +658,10 @@
      "t": "2026-12-26T20:49:50.249Z",
      "pp": 4349,
      "total": 21745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -719,7 +747,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 5499,
     "total": 27495
@@ -765,6 +793,10 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 5499,
      "total": 27495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -774,16 +806,16 @@
    "ret": "2027-01-25",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5499,
-    "total": 27495
+    "pp": 5099,
+    "total": 25495
    },
    "min": {
-    "pp": 5449,
-    "total": 27245,
-    "at": "2026-12-13T11:50:05.870Z"
+    "pp": 5099,
+    "total": 25495,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-10&idWylot=287516_433810&idPrzylot=287516_433790",
    "outbound": {
@@ -800,8 +832,8 @@
     "arrivalTime": "21:10",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 1560,
-   "returnPrice": 3939,
+   "outboundPrice": 2040,
+   "returnPrice": 3059,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -821,6 +853,11 @@
      "t": "2026-12-27T14:29:18.147Z",
      "pp": 5499,
      "total": 27495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5099,
+     "total": 25495
     }
    ]
   },
@@ -830,16 +867,16 @@
    "ret": "2027-02-01",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5500,
-    "total": 27500
+    "pp": 5199,
+    "total": 25995
    },
    "min": {
-    "pp": 5500,
-    "total": 27500,
-    "at": "2026-12-21T18:53:26.216Z"
+    "pp": 5199,
+    "total": 25995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=POZ&oneWay=false&data=2027-01-17&idWylot=287520_433811&idPrzylot=287520_433791",
    "outbound": {
@@ -856,8 +893,8 @@
     "arrivalTime": "21:10",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 1780,
-   "returnPrice": 3720,
+   "outboundPrice": 1520,
+   "returnPrice": 3679,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -877,6 +914,11 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 5500,
      "total": 27500
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5199,
+     "total": 25995
     }
    ]
   },
@@ -886,7 +928,7 @@
    "ret": "2027-02-08",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5349,
@@ -942,7 +984,7 @@
    "ret": "2027-02-15",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 4999,
@@ -993,7 +1035,7 @@
    "ret": "2027-02-22",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -1044,7 +1086,7 @@
    "ret": "2027-03-01",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 7500,
@@ -1095,11 +1137,11 @@
    "ret": "2027-03-08",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 4549,
-    "total": 22745
+    "pp": 4499,
+    "total": 22495
    },
    "min": {
     "pp": 4499,
@@ -1122,7 +1164,7 @@
     "arrivalDayOffset": 0
    },
    "outboundPrice": 1800,
-   "returnPrice": 2749,
+   "returnPrice": 2699,
    "history": [
     {
      "t": "2026-12-13T11:50:05.870Z",
@@ -1142,6 +1184,11 @@
      "t": "2026-12-23T13:14:47.702Z",
      "pp": 4549,
      "total": 22745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 4499,
+     "total": 22495
     }
    ]
   },
@@ -1151,7 +1198,7 @@
    "ret": "2027-03-15",
    "days": 15,
    "firstSeen": "2026-12-13T11:50:05.870Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 4099,
@@ -1218,7 +1265,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 5749,
     "total": 28745
@@ -1319,6 +1366,10 @@
      "t": "2026-12-27T23:47:03.581Z",
      "pp": 5749,
      "total": 28745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -1328,7 +1379,7 @@
    "ret": "2027-01-24",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 4799,
@@ -1354,8 +1405,8 @@
     "arrivalTime": "17:50",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 1520,
-   "returnPrice": 3279,
+   "outboundPrice": 1920,
+   "returnPrice": 2879,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1424,11 +1475,11 @@
    "ret": "2027-01-31",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5599,
-    "total": 27995
+    "pp": 5699,
+    "total": 28495
    },
    "min": {
     "pp": 5499,
@@ -1451,7 +1502,7 @@
     "arrivalDayOffset": 0
    },
    "outboundPrice": 1960,
-   "returnPrice": 3639,
+   "returnPrice": 3739,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1496,6 +1547,11 @@
      "t": "2026-12-23T15:14:51.169Z",
      "pp": 5599,
      "total": 27995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5699,
+     "total": 28495
     }
    ]
   },
@@ -1506,7 +1562,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 4449,
     "total": 22245
@@ -1596,6 +1652,10 @@
      "t": "2026-12-27T14:29:18.147Z",
      "pp": 4449,
      "total": 22245
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -1605,11 +1665,11 @@
    "ret": "2027-02-14",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5199,
-    "total": 25995
+    "pp": 4949,
+    "total": 24745
    },
    "min": {
     "pp": 4199,
@@ -1631,8 +1691,8 @@
     "arrivalTime": "17:50",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2080,
-   "returnPrice": 3119,
+   "outboundPrice": 1980,
+   "returnPrice": 2969,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1711,6 +1771,11 @@
      "t": "2026-12-23T10:14:42.573Z",
      "pp": 5199,
      "total": 25995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 4949,
+     "total": 24745
     }
    ]
   },
@@ -1720,16 +1785,16 @@
    "ret": "2027-02-21",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6099,
-    "total": 30495
+    "pp": 5799,
+    "total": 28995
    },
    "min": {
-    "pp": 6099,
-    "total": 30495,
-    "at": "2026-12-23T10:14:42.573Z"
+    "pp": 5799,
+    "total": 28995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-02-06&idWylot=287958_433504&idPrzylot=287958_433527",
    "outbound": {
@@ -1746,8 +1811,8 @@
     "arrivalTime": "17:50",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2440,
-   "returnPrice": 3659,
+   "outboundPrice": 2320,
+   "returnPrice": 3479,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1772,6 +1837,11 @@
      "t": "2026-12-23T10:14:42.573Z",
      "pp": 6099,
      "total": 30495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5799,
+     "total": 28995
     }
    ]
   },
@@ -1781,11 +1851,11 @@
    "ret": "2027-02-28",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6749,
-    "total": 33745
+    "pp": 6649,
+    "total": 33245
    },
    "min": {
     "pp": 6299,
@@ -1807,8 +1877,8 @@
     "arrivalTime": "17:50",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2580,
-   "returnPrice": 4169,
+   "outboundPrice": 2560,
+   "returnPrice": 4089,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1848,6 +1918,11 @@
      "t": "2026-12-23T11:14:40.868Z",
      "pp": 6749,
      "total": 33745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6649,
+     "total": 33245
     }
    ]
   },
@@ -1857,16 +1932,16 @@
    "ret": "2027-03-07",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5749,
-    "total": 28745
+    "pp": 5449,
+    "total": 27245
    },
    "min": {
-    "pp": 5749,
-    "total": 28745,
-    "at": "2026-12-23T11:14:40.868Z"
+    "pp": 5449,
+    "total": 27245,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/tajlandia/bangkok?skad=KTW&oneWay=false&data=2027-02-20&idWylot=287962_433506&idPrzylot=287962_433529",
    "outbound": {
@@ -1883,8 +1958,8 @@
     "arrivalTime": "17:50",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2220,
-   "returnPrice": 3529,
+   "outboundPrice": 2100,
+   "returnPrice": 3349,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1909,6 +1984,11 @@
      "t": "2026-12-23T11:14:40.868Z",
      "pp": 5749,
      "total": 28745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5449,
+     "total": 27245
     }
    ]
   },
@@ -1918,11 +1998,11 @@
    "ret": "2027-03-14",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5049,
-    "total": 25245
+    "pp": 5149,
+    "total": 25745
    },
    "min": {
     "pp": 5049,
@@ -1945,7 +2025,7 @@
     "arrivalDayOffset": 0
    },
    "outboundPrice": 2000,
-   "returnPrice": 3049,
+   "returnPrice": 3149,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -1970,6 +2050,11 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 5049,
      "total": 25245
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5149,
+     "total": 25745
     }
    ]
   },
@@ -1980,7 +2065,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 7549,
     "total": 37745
@@ -2026,6 +2111,10 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 7549,
      "total": 37745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -2174,11 +2263,11 @@
    "ret": "2027-02-06",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6199,
-    "total": 30995
+    "pp": 6299,
+    "total": 31495
    },
    "min": {
     "pp": 6149,
@@ -2201,7 +2290,7 @@
     "arrivalDayOffset": 0
    },
    "outboundPrice": 2440,
-   "returnPrice": 3759,
+   "returnPrice": 3859,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2221,6 +2310,11 @@
      "t": "2026-12-25T22:48:30.933Z",
      "pp": 6199,
      "total": 30995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6299,
+     "total": 31495
     }
    ]
   },
@@ -2230,11 +2324,11 @@
    "ret": "2027-02-20",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6149,
-    "total": 30745
+    "pp": 6049,
+    "total": 30245
    },
    "min": {
     "pp": 6049,
@@ -2256,8 +2350,8 @@
     "arrivalTime": "15:35",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2460,
-   "returnPrice": 3689,
+   "outboundPrice": 2420,
+   "returnPrice": 3629,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2277,6 +2371,11 @@
      "t": "2026-12-22T16:42:07.270Z",
      "pp": 6149,
      "total": 30745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6049,
+     "total": 30245
     }
    ]
   },
@@ -2286,7 +2385,7 @@
    "ret": "2027-02-27",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 6949,
@@ -2342,7 +2441,7 @@
    "ret": "2027-03-06",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5749,
@@ -2368,8 +2467,8 @@
     "arrivalTime": "15:35",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2300,
-   "returnPrice": 3449,
+   "outboundPrice": 2200,
+   "returnPrice": 3549,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2393,11 +2492,11 @@
    "ret": "2027-03-13",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5749,
-    "total": 28745
+    "pp": 5849,
+    "total": 29245
    },
    "min": {
     "pp": 5749,
@@ -2420,7 +2519,7 @@
     "arrivalDayOffset": 0
    },
    "outboundPrice": 2220,
-   "returnPrice": 3529,
+   "returnPrice": 3629,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2435,6 +2534,11 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 5749,
      "total": 28745
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5849,
+     "total": 29245
     }
    ]
   },
@@ -2444,16 +2548,16 @@
    "ret": "2027-01-18",
    "days": 14,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 7499,
-    "total": 37495
+    "pp": 2799,
+    "total": 13995
    },
    "min": {
-    "pp": 6949,
-    "total": 34745,
-    "at": "2026-12-13T12:06:17.137Z"
+    "pp": 2799,
+    "total": 13995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-04&idWylot=287854_434923&idPrzylot=287854_433385",
    "outbound": {
@@ -2470,8 +2574,8 @@
     "arrivalTime": "22:40",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2060,
-   "returnPrice": 5439,
+   "outboundPrice": 1100,
+   "returnPrice": 1699,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2491,6 +2595,11 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 7499,
      "total": 37495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 2799,
+     "total": 13995
     }
    ]
   },
@@ -2500,16 +2609,16 @@
    "ret": "2027-01-25",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6449,
-    "total": 32245
+    "pp": 6049,
+    "total": 30245
    },
    "min": {
-    "pp": 6449,
-    "total": 32245,
-    "at": "2026-12-13T12:06:17.137Z"
+    "pp": 6049,
+    "total": 30245,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-10&idWylot=287435_433405&idPrzylot=287435_433386",
    "outbound": {
@@ -2526,8 +2635,8 @@
     "arrivalTime": "22:40",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2400,
-   "returnPrice": 4049,
+   "outboundPrice": 2240,
+   "returnPrice": 3809,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2552,6 +2661,11 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 6449,
      "total": 32245
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6049,
+     "total": 30245
     }
    ]
   },
@@ -2561,16 +2675,16 @@
    "ret": "2027-02-01",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6199,
-    "total": 30995
+    "pp": 5849,
+    "total": 29245
    },
    "min": {
-    "pp": 6199,
-    "total": 30995,
-    "at": "2026-12-13T12:06:17.137Z"
+    "pp": 5849,
+    "total": 29245,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/wietnam/phu-quoc?skad=KTW&oneWay=false&data=2027-01-17&idWylot=287439_433406&idPrzylot=287439_433387",
    "outbound": {
@@ -2587,8 +2701,8 @@
     "arrivalTime": "22:40",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2420,
-   "returnPrice": 3779,
+   "outboundPrice": 2180,
+   "returnPrice": 3669,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2603,6 +2717,11 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 6199,
      "total": 30995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5849,
+     "total": 29245
     }
    ]
   },
@@ -2613,7 +2732,7 @@
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 6099,
     "total": 30495
@@ -2654,6 +2773,10 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 6099,
      "total": 30495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -2663,7 +2786,7 @@
    "ret": "2027-02-15",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 6149,
@@ -2714,11 +2837,11 @@
    "ret": "2027-02-22",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6099,
-    "total": 30495
+    "pp": 6249,
+    "total": 31245
    },
    "min": {
     "pp": 5999,
@@ -2741,7 +2864,7 @@
     "arrivalDayOffset": 0
    },
    "outboundPrice": 2400,
-   "returnPrice": 3699,
+   "returnPrice": 3849,
    "history": [
     {
      "t": "2026-12-13T12:06:17.137Z",
@@ -2766,6 +2889,11 @@
      "t": "2026-12-23T17:14:52.299Z",
      "pp": 6099,
      "total": 30495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6249,
+     "total": 31245
     }
    ]
   },
@@ -2775,7 +2903,7 @@
    "ret": "2027-03-01",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 7999,
@@ -2826,7 +2954,7 @@
    "ret": "2027-03-08",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -2877,7 +3005,7 @@
    "ret": "2027-03-15",
    "days": 15,
    "firstSeen": "2026-12-13T12:06:17.137Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -2928,16 +3056,16 @@
    "ret": "2027-01-21",
    "days": 14,
    "firstSeen": "2026-12-14T19:09:15.487Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5999,
-    "total": 29995
+    "pp": 4999,
+    "total": 24995
    },
    "min": {
-    "pp": 5999,
-    "total": 29995,
-    "at": "2026-12-17T13:14:24.232Z"
+    "pp": 4999,
+    "total": 24995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?skad=KTW&oneWay=false&data=2027-01-07&idWylot=286867_430904&idPrzylot=286867_430892",
    "outbound": {
@@ -2954,8 +3082,8 @@
     "arrivalTime": "09:10",
     "arrivalDayOffset": 1
    },
-   "outboundPrice": 1320,
-   "returnPrice": 4679,
+   "outboundPrice": 2000,
+   "returnPrice": 2999,
    "history": [
     {
      "t": "2026-12-14T19:09:15.487Z",
@@ -2971,6 +3099,11 @@
      "t": "2026-12-17T13:14:24.232Z",
      "pp": 5999,
      "total": 29995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 4999,
+     "total": 24995
     }
    ]
   },
@@ -2980,7 +3113,7 @@
    "ret": "2027-03-04",
    "days": 14,
    "firstSeen": "2026-12-14T19:09:15.487Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 6299,
@@ -3032,7 +3165,7 @@
    "ret": "2027-02-21",
    "days": 14,
    "firstSeen": "2026-12-14T19:25:16.618Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 7699,
@@ -3083,7 +3216,7 @@
    "ret": "2027-02-28",
    "days": 14,
    "firstSeen": "2026-12-14T19:25:16.618Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 7599,
@@ -3143,11 +3276,11 @@
    "ret": "2027-03-07",
    "days": 14,
    "firstSeen": "2026-12-14T19:25:16.618Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 7799,
-    "total": 38995
+    "pp": 7649,
+    "total": 38245
    },
    "min": {
     "pp": 7499,
@@ -3170,7 +3303,7 @@
     "arrivalDayOffset": 1
    },
    "outboundPrice": 3000,
-   "returnPrice": 4799,
+   "returnPrice": 4649,
    "history": [
     {
      "t": "2026-12-14T19:25:16.618Z",
@@ -3181,6 +3314,11 @@
      "t": "2026-12-21T10:26:15.925Z",
      "pp": 7799,
      "total": 38995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 7649,
+     "total": 38245
     }
    ]
   },
@@ -3190,7 +3328,7 @@
    "ret": "2027-03-14",
    "days": 14,
    "firstSeen": "2026-12-14T19:25:16.618Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 7399,
@@ -3232,7 +3370,7 @@
    "ret": "2027-01-17",
    "days": 14,
    "firstSeen": "2026-12-15T08:00:32.585Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5799,
@@ -3288,7 +3426,7 @@
    "ret": "2027-01-24",
    "days": 14,
    "firstSeen": "2026-12-15T08:00:32.585Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 6899,
@@ -3335,7 +3473,7 @@
    "ret": "2027-02-07",
    "days": 14,
    "firstSeen": "2026-12-15T08:00:32.585Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 6899,
@@ -3383,7 +3521,7 @@
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 5499,
     "total": 27495
@@ -3444,6 +3582,10 @@
      "t": "2026-12-27T19:41:27.014Z",
      "pp": 5499,
      "total": 27495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -3453,11 +3595,11 @@
    "ret": "2027-01-28",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6999,
-    "total": 34995
+    "pp": 7049,
+    "total": 35245
    },
    "min": {
     "pp": 6099,
@@ -3479,8 +3621,8 @@
     "arrivalTime": "16:45",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2000,
-   "returnPrice": 4999,
+   "outboundPrice": 1580,
+   "returnPrice": 5469,
    "history": [
     {
      "t": "2026-12-15T10:45:24.724Z",
@@ -3520,6 +3662,11 @@
      "t": "2026-12-27T19:41:27.014Z",
      "pp": 6999,
      "total": 34995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 7049,
+     "total": 35245
     }
    ]
   },
@@ -3529,16 +3676,16 @@
    "ret": "2027-02-04",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 5899,
-    "total": 29495
+    "pp": 5399,
+    "total": 26995
    },
    "min": {
-    "pp": 5899,
-    "total": 29495,
-    "at": "2026-12-23T12:14:41.221Z"
+    "pp": 5399,
+    "total": 26995,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/malezja/penang?skad=WAW&oneWay=false&data=2027-01-20&idWylot=286317_430189&idPrzylot=286317_430170",
    "outbound": {
@@ -3555,8 +3702,8 @@
     "arrivalTime": "16:45",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2360,
-   "returnPrice": 3539,
+   "outboundPrice": 2160,
+   "returnPrice": 3239,
    "history": [
     {
      "t": "2026-12-15T10:45:24.724Z",
@@ -3576,6 +3723,11 @@
      "t": "2026-12-27T19:41:27.014Z",
      "pp": 5899,
      "total": 29495
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 5399,
+     "total": 26995
     }
    ]
   },
@@ -3585,11 +3737,11 @@
    "ret": "2027-02-11",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6049,
-    "total": 30245
+    "pp": 6149,
+    "total": 30745
    },
    "min": {
     "pp": 6049,
@@ -3611,8 +3763,8 @@
     "arrivalTime": "16:45",
     "arrivalDayOffset": 0
    },
-   "outboundPrice": 2400,
-   "returnPrice": 3649,
+   "outboundPrice": 2440,
+   "returnPrice": 3709,
    "history": [
     {
      "t": "2026-12-15T10:45:24.724Z",
@@ -3627,6 +3779,11 @@
      "t": "2026-12-27T19:41:27.014Z",
      "pp": 6049,
      "total": 30245
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6149,
+     "total": 30745
     }
    ]
   },
@@ -3636,7 +3793,7 @@
    "ret": "2027-02-18",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -3687,7 +3844,7 @@
    "ret": "2027-02-25",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5999,
@@ -3738,7 +3895,7 @@
    "ret": "2027-03-04",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -3789,7 +3946,7 @@
    "ret": "2027-03-11",
    "days": 15,
    "firstSeen": "2026-12-15T10:45:24.724Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
     "pp": 5499,
@@ -3841,7 +3998,7 @@
    "days": 15,
    "firstSeen": "2026-12-17T12:14:20.195Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 5999,
     "total": 29995
@@ -3897,6 +4054,10 @@
      "t": "2026-12-22T12:05:46.023Z",
      "pp": 5999,
      "total": 29995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
@@ -3906,16 +4067,16 @@
    "ret": "2027-02-11",
    "days": 14,
    "firstSeen": "2026-12-17T16:17:38.275Z",
-   "lastSeen": "2026-12-28T06:13:16.808Z",
+   "lastSeen": "2027-01-01T10:51:24.388Z",
    "available": true,
    "current": {
-    "pp": 6599,
-    "total": 32995
+    "pp": 6299,
+    "total": 31495
    },
    "min": {
-    "pp": 6599,
-    "total": 32995,
-    "at": "2026-12-21T15:11:19.748Z"
+    "pp": 6299,
+    "total": 31495,
+    "at": "2027-01-01T10:51:24.388Z"
    },
    "bookingUrl": "https://r.pl/bilety-czarterowe/meksyk/puerto-vallarta?skad=KTW&oneWay=false&data=2027-01-28&idWylot=286870_430907&idPrzylot=286870_430895",
    "outbound": {
@@ -3933,7 +4094,7 @@
     "arrivalDayOffset": 1
    },
    "outboundPrice": 1260,
-   "returnPrice": 5339,
+   "returnPrice": 5039,
    "history": [
     {
      "t": "2026-12-17T16:17:38.275Z",
@@ -3944,6 +4105,11 @@
      "t": "2026-12-21T15:11:19.748Z",
      "pp": 6599,
      "total": 32995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "pp": 6299,
+     "total": 31495
     }
    ]
   },
@@ -4094,7 +4260,7 @@
    "days": 14,
    "firstSeen": "2026-12-19T16:57:35.817Z",
    "lastSeen": "2026-12-28T06:13:16.808Z",
-   "available": true,
+   "available": false,
    "current": {
     "pp": 2999,
     "total": 14995
@@ -4145,6 +4311,10 @@
      "t": "2026-12-27T19:41:27.014Z",
      "pp": 2999,
      "total": 14995
+    },
+    {
+     "t": "2027-01-01T10:51:24.388Z",
+     "available": false
     }
    ]
   },
